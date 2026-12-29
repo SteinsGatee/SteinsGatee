@@ -2,9 +2,11 @@
 
 我是 **Akuya**，在上海研究 AI、电商和游戏。我会拆开一个开源项目，改动其中一个机制，再做个能亲手验证的实验。
 
-[世界线观测站](https://steinsgatee.github.io/)　·　[开发实验报告](https://steinsgatee.github.io/posts/)　·　[RSS](https://steinsgatee.github.io/index.xml)
+**[我的知识库 · 100 篇笔记](https://steinsgatee.github.io/akuya-knowledge/)**　·　[世界线观测站](https://steinsgatee.github.io/)　·　[开发实验报告](https://steinsgatee.github.io/posts/)　·　[RSS](https://steinsgatee.github.io/index.xml)
 
 ## Agent 开源实践
+
+[跟着知识库做 23 道实操题](https://steinsgatee.github.io/akuya-knowledge/#agent-labs)　·　[对照 4 个小模型的 128 次工具选择](https://steinsgatee.github.io/agent-learning/agent-dojo/clinic.html)　·　[笔记配套代码](https://github.com/SteinsGatee/akuya-code-lab/tree/main/projects)
 
 <p align="center">
   <a href="https://steinsgatee.github.io/agent-learning/daymark-agent/"><img width="32%" src="https://raw.githubusercontent.com/SteinsGatee/agent-learning/main/docs/daymark-agent/preview.png" alt="Daymark 个人助理"></a>
@@ -26,7 +28,7 @@
   <a href="https://steinsgatee.github.io/puzzle-foundry/"><img width="32%" src="https://raw.githubusercontent.com/SteinsGatee/puzzle-foundry/main/preview.png" alt="Puzzle Foundry 可解关卡生成与编辑"></a>
 </p>
 
-**[Shelf Pilot](https://steinsgatee.github.io/shelf-pilot/)**　用真实历史交易查净额、冲销和共购，把复核事项交给 Daymark。支持本地模型和 MCP。 [源码](https://github.com/SteinsGatee/shelf-pilot)
+**[Shelf Pilot](https://steinsgatee.github.io/shelf-pilot/)**　从 53.6 万条历史商品明细查净额、冲销和共购。交给 Crew Lab 审校，再用 Daymark 排程。支持本机模型和 MCP。 [源码](https://github.com/SteinsGatee/shelf-pilot)
 
 **[Rollback Lab](https://steinsgatee.github.io/rollback-lab/)**　打一局机甲对战，给录像加上延迟和丢包，逐帧看预测如何被纠正。 [源码](https://github.com/SteinsGatee/rollback-lab)
 
