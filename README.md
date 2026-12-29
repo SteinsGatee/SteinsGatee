@@ -6,28 +6,17 @@
 
 ## 代表作
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://steinsgatee.github.io/shelf-pilot/"><img src="https://raw.githubusercontent.com/SteinsGatee/shelf-pilot/main/preview.png" alt="Shelf Pilot 电商经营台"></a>
-<br><strong>Shelf Pilot</strong>
-<p>给帐篷多投 230 元，全店为什么反而少赚？让 Agent 重排预算，再用留出的数据检验。</p>
-<a href="https://steinsgatee.github.io/shelf-pilot/">在线试算</a> · <a href="https://github.com/SteinsGatee/shelf-pilot">源码</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://steinsgatee.github.io/rollback-lab/"><img src="https://raw.githubusercontent.com/SteinsGatee/rollback-lab/main/preview.png" alt="Rollback Lab 对战回滚与网络时间轴"></a>
-<br><strong>Rollback Lab</strong>
-<p>打完一局，给录像加上延迟和丢包。逐帧对照预测与修正，看看第 955 帧发生了什么。</p>
-<a href="https://steinsgatee.github.io/rollback-lab/">开始对战</a> · <a href="https://github.com/SteinsGatee/rollback-lab">源码</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://steinsgatee.github.io/puzzle-foundry/"><img src="https://raw.githubusercontent.com/SteinsGatee/puzzle-foundry/main/preview.png" alt="Puzzle Foundry 可解关卡生成与编辑"></a>
-<br><strong>Puzzle Foundry</strong>
-<p>生成一张推箱地图，移动一堵墙。看 A* 如何识别死锁，证明最少需要推几次。</p>
-<a href="https://steinsgatee.github.io/puzzle-foundry/">打开工坊</a> · <a href="https://github.com/SteinsGatee/puzzle-foundry">源码</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://steinsgatee.github.io/shelf-pilot/"><img width="32%" src="https://raw.githubusercontent.com/SteinsGatee/shelf-pilot/main/preview.png" alt="Shelf Pilot 电商经营台"></a>
+  <a href="https://steinsgatee.github.io/rollback-lab/"><img width="32%" src="https://raw.githubusercontent.com/SteinsGatee/rollback-lab/main/preview.png" alt="Rollback Lab 对战回滚与网络时间轴"></a>
+  <a href="https://steinsgatee.github.io/puzzle-foundry/"><img width="32%" src="https://raw.githubusercontent.com/SteinsGatee/puzzle-foundry/main/preview.png" alt="Puzzle Foundry 可解关卡生成与编辑"></a>
+</p>
+
+**[Shelf Pilot](https://steinsgatee.github.io/shelf-pilot/)**　让电商 Agent 分配广告预算、模拟补货，再用留出的数据检验方案。 [源码](https://github.com/SteinsGatee/shelf-pilot)
+
+**[Rollback Lab](https://steinsgatee.github.io/rollback-lab/)**　打一局机甲对战，给录像加上延迟和丢包，逐帧看预测如何被纠正。 [源码](https://github.com/SteinsGatee/rollback-lab)
+
+**[Puzzle Foundry](https://steinsgatee.github.io/puzzle-foundry/)**　生成推箱关卡，移动一堵墙，看 A* 如何识别死锁、验证最少推动次数。 [源码](https://github.com/SteinsGatee/puzzle-foundry)
 
 **[实验笔记 · 多投 230 元，为什么全店反而少赚 271.51 元？](./docs/2026-12-29-代表作/实验笔记.md)**  
 还有同一场对战的两种预测策略，以及在 10 张地图上比较三种搜索方法的实测结果。
