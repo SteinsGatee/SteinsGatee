@@ -1,6 +1,6 @@
 [![Akuya · 未来道具研究所 · AI、电商、游戏](./lab.svg)](https://steinsgatee.github.io/)
 
-我是 **Akuya**，在上海研究 AI、电商和游戏。我会拆开一个开源项目，改动其中一个机制，再做个能亲手验证的实验。
+我是 **Akuya**，在研究 AI、电商和游戏。我会拆开一个开源项目，改动其中一个机制，再做个能亲手验证的实验。
 
 **[我的知识库 · 100 篇笔记](https://steinsgatee.github.io/akuya-knowledge/)**　·　[世界线观测站](https://steinsgatee.github.io/)　·　[开发实验报告](https://steinsgatee.github.io/posts/)　·　[RSS](https://steinsgatee.github.io/index.xml)
 
