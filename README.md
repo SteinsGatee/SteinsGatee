@@ -20,6 +20,8 @@
 
 **[Agent Dojo](https://steinsgatee.github.io/agent-learning/agent-dojo/)**　把 learn-claude-code 改成六个实训。先让 Agent 说错库存，再修好它的工具调用。 [源码与对照](https://github.com/SteinsGatee/agent-learning/tree/main/docs/agent-dojo)
 
+**[Agent Atelier](https://steinsgatee.github.io/agent-learning/agent-atelier/)**　在 Mac 上给同一份 Qwen3 训练三套 LoRA。可以逐步对照协作、个人助理和规则改进的执行结果，查看改动为什么被保留或撤回。 [训练代码](https://github.com/SteinsGatee/agent-learning/tree/main/agent-tuning)
+
 ## 电商与游戏研发
 
 <p align="center">
