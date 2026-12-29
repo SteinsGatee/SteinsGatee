@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 228" width="1120" height="228" role="img" aria-labelledby="title">
+<title id="title">Akuya · Future Gadget Lab · AI, Commerce and Games</title>
+<defs>
+  <linearGradient id="case" x2=".2" y2="1">
+    <stop stop-color="#292a2d"/><stop offset="1" stop-color="#16171a"/>
+  </linearGradient>
+  <radialGradient id="screen"><stop stop-color="#222a2a"/><stop offset="1" stop-color="#101619"/></radialGradient>
+  <linearGradient id="knob" x2=".6" y2="1"><stop stop-color="#74736d"/><stop offset=".5" stop-color="#434343"/><stop offset="1" stop-color="#292a2c"/></linearGradient>
+  <linearGradient id="signal"><stop stop-color="#bc6433"/><stop offset=".25" stop-color="#ff9740"/><stop offset=".58" stop-color="#ffcc7e"/><stop offset="1" stop-color="#ee8845"/></linearGradient>
+  <pattern x="24" y="18" id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9fc4bb" stroke-opacity=".22"/></pattern>
+  <pattern id="holes" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.1" fill="#0c0e11"/><circle cx="5" cy="5.8" r="2" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  <pattern id="ticks" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#b3cac2" stroke-opacity=".62" stroke-width="2"/></pattern>
+  <clipPath id="clip"><rect x="430" y="25" width="532" height="178" rx="19"/></clipPath>
+  <filter id="bloom" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="wave" d="M420 115 C445 115 461 108 478 113 S511 127 534 104 S558 73 578 125 S605 159 624 91 S653 32 676 122 S706 198 726 98 S751 36 771 117 S800 153 819 101 S846 76 860 113 S891 140 908 113 S944 95 973 117"/>
+  <g id="screw"><circle r="5" fill="#090a0b" stroke="#434347"/><path d="M-2.4 2.4l4.8-4.8" stroke="#6a6866" stroke-width="1.5"/></g>
+</defs>
+<rect width="1120" height="228" rx="20" fill="url(#case)"/>
+<rect x="2" y="2" width="1116" height="224" rx="18" stroke="#ffffff" stroke-opacity=".09" fill="none"/>
+<use href="#screw" x="21" y="21"/><use href="#screw" x="1099" y="21"/><use href="#screw" x="21" y="207"/><use href="#screw" x="1099" y="207"/>
+<g font-family="'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace">
+  <circle cx="61" cy="48" r="8" fill="#ff963d" filter="url(#bloom)"/>
+  <circle cx="61" cy="48" r="5" fill="#ffb35e"/>
+  <text x="80" y="54" fill="#ffb871" font-size="17" letter-spacing="3">FUTURE GADGET LAB</text>
+  <path d="M54 146l26-70h18l26 70h-17l-5-15H76l-5 15zm27-29h16l-8-24zM133 76h16v29l26-29h20l-29 31 31 39h-21l-21-27-6 6v21h-16zM203 76h16v41q0 15 14 15t14-15V76h16v42q0 30-30 30t-30-30zM269 76h19l15 28 15-28h18l-25 44v26h-16v-26zM321 146l26-70h18l26 70h-17l-5-15h-26l-5 15zm27-29h16l-8-24z" fill="#faf1df" fill-rule="evenodd"/>
+  <text x="55" y="185" font-size="18" fill="#e4dace" letter-spacing="2.3">AI <tspan fill="#e48d4a">/</tspan> COMMERCE <tspan fill="#e48d4a">/</tspan> GAMES</text>
+  <rect x="423" y="19" width="546" height="192" rx="24" fill="#0b0e10" stroke="#474749" stroke-width="1.5"/>
+  <g clip-path="url(#clip)">
+    <path d="M430 25h532v178H430z" fill="url(#screen)"/>
+    <path d="M430 25h532v178H430z" fill="url(#grid)" />
+    <path d="M430 114h532M696 25v178" stroke="#84a799" stroke-opacity=".4" stroke-dasharray="4 4"/>
+    <rect x="432" y="112" width="528" height="5" fill="url(#ticks)" opacity=".7"/>
+    <path d="M425 133Q465 133 502 104T584 104T666 104T748 104T830 104T912 104T994 104" fill="none" stroke="#7fc5ba" stroke-width="1.7" opacity=".75"/>
+    <use href="#wave" stroke="#ff8a2b" stroke-width="8" fill="none" filter="url(#bloom)" opacity=".62"/>
+    <use href="#wave" stroke="url(#signal)" stroke-width="3.6" fill="none"/>
+    <g font-size="13" letter-spacing="1">
+      <text x="452" y="52" fill="#ffb066">CH 1</text><text x="505" y="52" fill="#84c6ba">CH 2</text>
+      <text x="452" y="184" fill="#99b1ac">2 ms/div</text><text x="877" y="184" fill="#ffb066">1.048596</text>
+    </g>
+  </g>
+  <g transform="translate(1034 90)">
+    <circle r="46" fill="none" stroke="#b0a997" stroke-width="6" stroke-dasharray="1.4 6.63"/>
+    <circle cy="4" r="37" fill="#0c0d0e"/><circle r="35" fill="url(#knob)" stroke="#747270"/>
+    <circle r="29" fill="#292a2c" stroke="#191b1c" stroke-width="2"/><path d="M12 -17l7-10" stroke="#ffad5b" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <rect x="990" y="155" width="90" height="40" fill="url(#holes)"/>
+</g>
+</svg>
