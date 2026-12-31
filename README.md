@@ -43,6 +43,8 @@ First-round results for the local Daymark. I wrote the test items myself and use
 | [tqdm](https://github.com/tqdm/tqdm/pull/2061)<br>[![PR status](https://img.shields.io/github/pulls/detail/state/tqdm/tqdm/2061?label=PR&style=flat-square)](https://github.com/tqdm/tqdm/pull/2061) | 使用 `--write-bytes` 时，第一次刷新进度就崩溃。<br>`--write-bytes` crashes on the first progress update. |
 | [Day.js](https://github.com/iamkun/dayjs/pull/3461)<br>[![PR status](https://img.shields.io/github/pulls/detail/state/iamkun/dayjs/3461?label=PR&style=flat-square)](https://github.com/iamkun/dayjs/pull/3461) | 严格模式判为无效的日期，调用 `startOf` 后又变成有效。<br>A date rejected in strict mode turns valid again after `startOf`. |
 
+修复前后的对比和复现方法 Before, after and how to reproduce：[LangChain.js](https://github.com/SteinsGatee/langchainjs)　·　[VoltAgent](https://github.com/SteinsGatee/voltagent)　·　[ChatDev](https://github.com/SteinsGatee/ChatDev)　·　[tqdm](https://github.com/SteinsGatee/tqdm)　·　[Day.js](https://github.com/SteinsGatee/dayjs)
+
 ## 小工具 · Small tools
 
 | 工具 · Tool | 做什么 · What it does |
